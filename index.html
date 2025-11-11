@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para Papá — De Julieta</title>
+  <style>
+    :root {
+      --color-fondo: #fff9f5;
+      --color-principal: #ff6b6b;
+      --color-secundario: #ffd3b6;
+      --color-texto: #333;
+      --color-suave: #888;
+      --radio: 20px;
+      --sombra: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, var(--color-fondo), #fff0eb);
+      color: var(--color-texto);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .tarjeta {
+      max-width: 800px;
+      width: 100%;
+      background: white;
+      border-radius: var(--radio);
+      box-shadow: var(--sombra);
+      overflow: hidden;
+      animation: aparecer 1s ease;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--color-principal), var(--color-secundario));
+      color: white;
+      text-align: center;
+      padding: 1.8rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    main p {
+      margin-bottom: 1.2rem;
+      font-size: 1.1rem;
+    }
+
+    .firma {
+      margin-top: 1.5rem;
+      text-align: right;
+      font-style: italic;
+      color: var(--color-principal);
+    }
+
+    footer {
+      background: #fff2ee;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: var(--color-suave);
+    }
+
+    .corazon {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      background-color: var(--color-principal);
+      transform: rotate(-45deg);
+      position: relative;
+      animation: latido 1.5s infinite ease-in-out;
+      margin: 0 4px;
+    }
+    .corazon::before, .corazon::after {
+      content: "";
+      width: 24px;
+      height: 24px;
+      background-color: var(--color-principal);
+      border-radius: 50%;
+      position: absolute;
+    }
+    .corazon::before { top: -12px; left: 0; }
+    .corazon::after { left: 12px; top: 0; }
+
+    @keyframes latido {
+      0%, 100% { transform: scale(1) rotate(-45deg); }
+      50% { transform: scale(1.2) rotate(-45deg); }
+    }
+
+    @media (max-width: 600px) {
+      main { padding: 1.2rem; }
+      header h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="tarjeta">
+    <header>
+      <h1>Para mi pacha querido ❤️</h1>
+    </header>
+    <main>
+      <p>Hola, pacha. te quería decir algo sincero, pero hoy quería hacerlo: te amo mucho. Sos mi ejemplo, mi apoyo y la persona que siempre está cuando más lo necesito.</p>
+      <p>Gracias por cada charla, por cada consejo, por esas veces que te hiciste el gracioso solo para verme sonreír. Gracias por creer en mí incluso cuando ni yo lo hacía. Gracias por ser tan vos: con tus locuras, tus chistes, tus abrazos fuertes y tu forma única de cuidar.</p>
+      <p>Ojalá pudiera devolverte al menos una parte de todo lo que me das. Porque si hay algo que tengo claro, es que tenerte como papá es un regalo enorme que la vida me dio.</p>
+      <p class="firma">Con todo mi amor,<br>Julieta <span class="corazon"></span></p>
+    </main>
+    <footer>
+      Hecho con mucho cariño por Julieta.
+    </footer>
+  </div>
+</body>
+</html>
